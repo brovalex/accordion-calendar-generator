@@ -26,7 +26,7 @@ export default class SVGCalendar extends SVGBase {
             var homeCoord = pageGroup
             .rect( 0,0 )
             .move( 0,0 )
-            .fill( "white" )
+            .fill( this.colors.white )
             // per week stuff
             page.forEach( (week, w) => {
                 this.drawWeekline(pageGroup, w, page.length)

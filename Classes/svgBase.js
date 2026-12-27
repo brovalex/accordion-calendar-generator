@@ -60,11 +60,11 @@ export default class SVGBase {
                 svg.rect(l, t).attr({ 
                     x: zeroH + c[0]*svgW + vectorH*l,
                     y: zeroY + c[1]*svgH + bleed[i][1]*this.inchToPx(this.paper.bleed) - t/2
-                    }).fill('black')
+                    }).fill(this.colors.black)
                 svg.rect(t, l).attr({ 
                     x: zeroH + c[0]*svgW + bleed[i][0]*this.inchToPx(this.paper.bleed), 
                     y: zeroY + c[1]*svgH + vectorV*l - t/2
-                    }).fill('black')
+                    }).fill(this.colors.black)
             })
     }
     drawFoldLines = (svg, pagesCount) => {
